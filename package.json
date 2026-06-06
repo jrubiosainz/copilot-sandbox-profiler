@@ -1,0 +1,16 @@
+{
+  "name": "copilot-sandbox-profiler",
+  "version": "1.0.0",
+  "description": "Profile agent sandbox network dependencies and generate allowedDomains configs for VS Code 1.123+",
+  "main": "src/index.js",
+  "bin": {
+    "copilot-sandbox-profiler": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node test/run.js"
+  },
+  "keywords": ["copilot", "sandbox", "vscode", "agent", "network", "security"],
+  "author": "jrubiosainz",
+  "license": "MIT"
+}
